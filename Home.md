@@ -19,6 +19,19 @@ root
 </code>
 </pre>
 
+The <code>pwiz-mzdb</code> contains several directories:
+<pre>
+<code>
+    mzdb
+        lib [static libraries dependancies + source code of some libs]
+        reader [source code for reading mzDB files]
+        threading [source code threading queues]
+        utils  [source code used in both 'reader' and 'writer']
+        writer [source code for writing mzDB files]
+    raw2mzDB.cpp entry point
+</code>
+</pre>
+
 ## Dependancies
 
 pwiz-mzdb depends on pwiz for its data model, which is statically linked during link phase.
