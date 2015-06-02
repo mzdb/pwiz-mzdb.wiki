@@ -46,9 +46,26 @@ These library which source code is available in <code>pwiz_mzdb/mzdb/lib</code> 
 
 We also have a major dependancy on Ceres-solver. Due to the difficulty of compiling it on Windows, a static library is provided and linked directly.
 
-
 ## Global classes description
 
+see the doxygen doc directory inside `pwiz_mzdb`
+
 ## Compilation options
+
+At the root of the pwiz project layout there is 'quickbuild.bat/sh'. In order to compile the project:
+<pre><code>quickbuilt.bat --i-agree-to-the-vendor-licenses</code></pre>
+All compilation directives are in the *Jamroot.jam*.
+
+You can specify a sub project to do incremental compiling.
+<pre><code>quickbuilt.bat pwiz_tools --i-agree-to-the-vendor-licenses</code></pre>
+
+If the target is 64-bits architecture, the flag **address-model** must be set to 64:
+<pre><code>quickbuilt.bat address-model=64 pwiz_tools --i-agree-to-the-vendor-licenses</code></pre>
+
+Linkage options, compilation options can be set:
+<pre><code>quickbuilt.bat <cxxflags>'/Oxa' <linkflags>'/LTCG' pwiz_tools --i-agree-to-the-vendor-licenses</code></pre>
+
+You can also specify the release mode using *<variant>* set to 'release' or 'debug'. A special compiler can be used using: *<toolset>*:
+<pre><code>quickbuilt.bat address-model=64 <toolset>msvc-10 <cxxflags>'/Oxa' <linkflags>'/LTCG' pwiz_tools --i-agree-to-the-vendor-licenses</code></pre>
 
 ## IDE
