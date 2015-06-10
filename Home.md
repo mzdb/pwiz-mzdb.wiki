@@ -62,6 +62,8 @@ You can specify a sub project to do incremental compiling.
 If the target is 64-bits architecture, the flag **address-model** must be set to 64:
 <pre><code>quickbuilt.bat address-model=64 pwiz_tools --i-agree-to-the-vendor-licenses</code></pre>
 
+**warning: MSVC *express* edition until 12 does not provide 64 bits compilers. Using `address-model` will result in a compilation failure.**
+
 Linkage options, compilation options can be set:
 <pre><code>quickbuilt.bat <cxxflags>'/Oxa' <linkflags>'/LTCG' pwiz_tools --i-agree-to-the-vendor-licenses</code></pre>
 
