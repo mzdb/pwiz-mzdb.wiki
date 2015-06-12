@@ -1,5 +1,11 @@
 # raw2mzDB options:
 
+**Convert a rawfile into mzDB file**
+
+User can decide to centroidize or *fit* certain ms level. If available, centroidization are performed using vendor algorithms. Otherwise, 2 peak pickers are used depending of the rawfile:
+- Thermo: custom peak picker
+- Others: pwiz continuous wavelet transform
+
 Generally, options have short and long term which is followed by value or not. Short term are preceded by `-`, longer terms by `--`.
 ```
 -i, --input : specify the input rawfile path
