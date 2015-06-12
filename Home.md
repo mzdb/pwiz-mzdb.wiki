@@ -39,7 +39,7 @@ There are also additional dependancies such as:
 
 * [sqlite](http://sqlite.org) (included in last versions of pwiz)
 * getopt_pp: a library for reading command line arguments
-* kyoto_cabinet: only used for during signal reconstruction process, i.e. conversion of mzDB to mzML for example.
+* [kyoto_cabinet](http://fallabs.com/kyotocabinet/): only used for during signal reconstruction process, i.e. conversion of mzDB to mzML for example.
 * pugixml: library for reading/writing XML data (i.e. *param tree*).
 
 These library which source code is available in <code>pwiz_mzdb/mzdb/lib</code> are compiled then statically linked.
@@ -48,11 +48,11 @@ We also have a major dependancy on [Ceres-solver](http://ceres-solver.org/) deve
 
 ## Global classes description
 
-see the doxygen doc directory inside `pwiz_mzdb`
+see the doxygen `doc` directory inside `pwiz_mzdb`
 
 ## Compilation options
 
-At the root of the pwiz project layout there is 'quickbuild.bat/sh'. In order to compile the project:
+At the root of the *pwiz* project layout there is 'quickbuild.bat/sh'. In order to compile the project:
 <pre><code>quickbuilt.bat --i-agree-to-the-vendor-licenses</code></pre>
 All compilation directives are in the *Jamroot.jam*.
 
