@@ -44,7 +44,7 @@ There are also additional dependancies such as:
 
 These library which source code is available in <code>pwiz_mzdb/mzdb/lib</code> are compiled then statically linked.
 
-We also have a major dependancy on Ceres-solver. Due to the difficulty of compiling it on Windows, a static library is provided and linked directly.
+We also have a major dependancy on Ceres-solver. Due to the difficulty of compiling it on Windows, a static library is provided and linked directly. **Ceres code has been compiled in release mode: no debug information are included, i.e. building raw2mzDB in debug mode will fail.**
 
 ## Global classes description
 
@@ -65,9 +65,22 @@ If the target is 64-bits architecture, the flag **address-model** must be set to
 **warning: MSVC *express* edition until 12 does not provide 64 bits compilers. Using `address-model` will result in a compilation failure.**
 
 Linkage options, compilation options can be set:
-<pre><code>quickbuilt.bat <cxxflags>'/Oxa' <linkflags>'/LTCG' pwiz_tools --i-agree-to-the-vendor-licenses</code></pre>
+<pre><code>quickbuilt.bat &lt;cxxflags&gt;'/Oxa' &lt;linkflags&gt;'/LTCG' pwiz_tools --i-agree-to-the-vendor-licenses</code></pre>
 
-You can also specify the release mode using *<variant>* set to 'release' or 'debug'. A special compiler can be used using: *<toolset>*:
-<pre><code>quickbuilt.bat address-model=64 <toolset>msvc-10 <cxxflags>'/Oxa' <linkflags>'/LTCG' pwiz_tools --i-agree-to-the-vendor-licenses</code></pre>
+You can also specify the release mode using *&lt;variant&gt;* set to 'release' or 'debug'. A special compiler can be used using: *&lt;toolset&gt;*:
+<pre><code>quickbuilt.bat address-model=64 &lt;toolset&gt;msvc-10 &lt;cxxflags&gt;'/Oxa' &lt;linkflags&gt;'/LTCG' pwiz_tools --i-agree-to-the-vendor-licenses</code></pre>
 
 ## IDE
+
+### [QtCreator](https://www.qt.io/download-open-source/)
+
+Just click `file`->`new project`->`import from existing sources` setting the root of the project. It generates a file `.includes` declarating the headers the project uses. It lacks VC headers so the line `C:/Program Files (x86)/Microsoft Visual Studio 10.0/VC/include` must be added to get good completion.
+
+![qtcreator editor](http://linux.leunen.com/wp-content/uploads/2009/03/qtcreator_editor.png)
+
+### Visual Studio
+
+Should work pretty well. Click `file`->`new`->`from existing sources`. Then, let you guide through project wizard.
+
+
+
