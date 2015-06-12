@@ -2,7 +2,7 @@
 
 ## Project layout description
 
-We follow the layout described [here](http://proteowizard.sourceforge.net/layout.shtml) for creating a project depending on Proteowizard. Code conventions and more details about pwiz subfolders are also described in this webpage.
+The layout for creating a project depending on *Proteowizard(pwiz)* is described [here](http://proteowizard.sourceforge.net/layout.shtml) . Code conventions and more details about pwiz subfolders are also described in this webpage.
 
 The root sources directory looks like this:
 <pre>
@@ -34,17 +34,17 @@ The <code>pwiz-mzdb</code> contains several directories:
 
 ## Dependancies
 
-pwiz-mzdb depends on pwiz for its data model, which is statically linked during link phase.
+pwiz-mzdb depends on *pwiz* for its data model, which is statically linked during link phase.
 There are also additional dependancies such as:
 
-* sqlite (included in last version of proteowizard)
+* [sqlite](http://sqlite.org) (included in last versions of pwiz)
 * getopt_pp: a library for reading command line arguments
 * kyoto_cabinet: only used for during signal reconstruction process, i.e. conversion of mzDB to mzML for example.
-* pugixml: library for reading/writing XML data (i.e. param tree).
+* pugixml: library for reading/writing XML data (i.e. *param tree*).
 
 These library which source code is available in <code>pwiz_mzdb/mzdb/lib</code> are compiled then statically linked.
 
-We also have a major dependancy on Ceres-solver. Due to the difficulty of compiling it on Windows, a static library is provided and linked directly. **Ceres code has been compiled in release mode: no debug information are included, i.e. building raw2mzDB in debug mode will fail.**
+We also have a major dependancy on [Ceres-solver](http://ceres-solver.org/) developed at Google. Due to the difficulty of compiling it on Windows, a static library is provided and linked directly. **Ceres has been compiled in release mode: no debug information are included, i.e. building raw2mzDB in debug mode will fail.**
 
 ## Global classes description
 
