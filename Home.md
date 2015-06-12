@@ -52,6 +52,8 @@ see the doxygen `doc` directory inside `pwiz_mzdb`
 
 ## Compilation options
 
+**WARNING: pwiz-mzdb uses C++ 11 features, which means it requires at least msvc-10.**
+
 At the root of the *pwiz* project layout there is 'quickbuild.bat/sh'. In order to compile the project:
 <pre><code>quickbuilt.bat --i-agree-to-the-vendor-licenses</code></pre>
 All compilation directives are in the *Jamroot.jam*.
