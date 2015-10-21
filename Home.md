@@ -55,22 +55,22 @@ see the doxygen `doc` directory inside `pwiz_mzdb`
 **WARNING: pwiz-mzdb uses C++ 11 features, which means it requires at least msvc-10.**
 
 At the root of the *pwiz* project layout there is 'quickbuild.bat/sh'. In order to compile the project:
-<pre><code>quickbuilt.bat --i-agree-to-the-vendor-licenses</code></pre>
+<pre><code>quickbuild.bat --i-agree-to-the-vendor-licenses</code></pre>
 All compilation directives are in the *Jamroot.jam*.
 
 You can specify a sub project to do incremental compiling.
-<pre><code>quickbuilt.bat pwiz_tools --i-agree-to-the-vendor-licenses</code></pre>
+<pre><code>quickbuild.bat pwiz_tools --i-agree-to-the-vendor-licenses</code></pre>
 
 If the target is 64-bits architecture, the flag **address-model** must be set to 64:
-<pre><code>quickbuilt.bat address-model=64 pwiz_tools --i-agree-to-the-vendor-licenses</code></pre>
+<pre><code>quickbuild.bat address-model=64 pwiz_tools --i-agree-to-the-vendor-licenses</code></pre>
 
 **warning: MSVC *express* edition until 12 does not provide 64 bits compilers. Using `address-model` will result in a compilation failure.**
 
 Linkage options, compilation options can be set:
-<pre><code>quickbuilt.bat &lt;cxxflags&gt;'/Oxa' &lt;linkflags&gt;'/LTCG' pwiz_tools --i-agree-to-the-vendor-licenses</code></pre>
+<pre><code>quickbuild.bat &lt;cxxflags&gt;'/Oxa' &lt;linkflags&gt;'/LTCG' pwiz_tools --i-agree-to-the-vendor-licenses</code></pre>
 
 You can also specify the release mode using *&lt;variant&gt;* set to 'release' or 'debug'. A special compiler can be used using: *&lt;toolset&gt;*:
-<pre><code>quickbuilt.bat address-model=64 &lt;toolset&gt;msvc-10 &lt;cxxflags&gt;'/Oxa' &lt;linkflags&gt;'/LTCG' pwiz_tools --i-agree-to-the-vendor-licenses</code></pre>
+<pre><code>quickbuild.bat address-model=64 &lt;toolset&gt;msvc-10 &lt;cxxflags&gt;'/Oxa' &lt;linkflags&gt;'/LTCG' pwiz_tools --i-agree-to-the-vendor-licenses</code></pre>
 
 ## IDE
 
